@@ -20,7 +20,8 @@ Por ejemplo: si el empleado cumple 5 años el 16 de diciembre, pero tiene sus va
 En la planilla actualmente empleada para realizar estos cálculos, tenemos:
 
 Antigüedad     Días
-00,50 - 05 --> 14
-05,01 - 10 --> 21
-10,01 - 20 --> 28
-20,01 - 40 --> 35
+
+* 00,50 - 05 --> 14
+* 05,01 - 10 --> 21
+* 10,01 - 20 --> 28
+* 20,01 - 40 --> 35
