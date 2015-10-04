@@ -14,3 +14,13 @@ Sólo si el cálculo de la antigüedad (con fecha de inicio el día de ingreso y
 
 El cálculo de la antigüedad se realiza utilizando la fecha de ingreso, y el 31 de diciembre del año en que le corresponde vacaciones.
 Por ejemplo: si el empleado cumple 5 años el 16 de diciembre, pero tiene sus vacaciones en octubre, le corresponden 21 días (5 años de antigüedad) debido a que se toma el 31 de diciembre como fecha final para el cálculo. 
+
+## Planilla vigente
+
+En la planilla actualmente empleada para realizar estos cálculos, tenemos:
+
+Antigüedad     Días
+00,50 - 05 --> 14
+05,01 - 10 --> 21
+10,01 - 20 --> 28
+20,01 - 40 --> 35
