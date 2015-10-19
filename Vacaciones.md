@@ -25,3 +25,25 @@ Antigüedad     Días
 * 05,01 - 10 --> 21
 * 10,01 - 20 --> 28
 * 20,01 - 40 --> 35
+
+### Pantalla `Vacaciones y Francos...` en Operario
+
+![Pantallazo de la ventana](http://i.imgur.com/j1aj2hP.png)
+
+* Ajuste de francos: valor fijo que se resta en el cálculo de francos (francos correspondientes - parte diario de franco - ajuste de franco - pagados). Sirve para ajustar el valor por francos no manejados por el sistema.
+
+* Ajuste de licencias: similar a Ajuste de francos. Utilizado para ajustar el valor de la formula por licencias no manejadas por el sistema. Fórmula: Licencias correspondientes por antigüedad de cada año trabajado - parte diario de licencia anual - ajuste de licencias.
+
+* Pagados: ajuste de francos pagados. Ajusta el valor de francos restantes.
+
+* Días Solicitados: utilizado para saber cuando las empleados entran en las próximas vacaciones.
+
+* Días de licencia por año según antigüedad: cantidad de días de licencia según la antigüedad del empleado.
+
+* Pendientes de años anteriores: Cantidad de días de vacaciones adeudados de años anteriores.
+
+* Francos acumulados: resultado de la fórmula de francos acumulados.
+
+* Licencias restantes: sumatoria de los días de licencia del año actual y licencias de otros años.
+
+* Días a favor: sumatoria de francos acumulados y licencias restantes, menos los días solicitados.
